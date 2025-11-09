@@ -1,0 +1,150 @@
+:root {
+  --primary: #2c3e50;
+  --secondary: #ecf0f1;
+  --accent: #6c63ff;
+  --success: #27ae60;
+  --danger: #e74c3c;
+  --white: #ffffff;
+  --text: #34495e;
+  --shadow: rgba(0, 0, 0, 0.2);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.6)),
+              url('/photos/Mainpagebg.jpg') no-repeat center center/cover;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.main-container {
+  width: 100%;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.form-box {
+  background-color: var(--white);
+  border-radius: 15px;
+  box-shadow: 0 0 30px var(--shadow);
+  max-width: 420px;
+  width: 100%;
+  overflow: hidden;
+  animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.form-header {
+  background-color: var(--accent);
+  color: var(--white);
+  padding: 30px;
+  font-size: 1.8em;
+  text-align: center;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.form-body {
+  padding: 30px;
+}
+
+.input-group {
+  margin-bottom: 20px;
+}
+
+.input-group label {
+  display: block;
+  font-size: 1rem;
+  color: var(--text);
+  margin-bottom: 8px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  transition: border-color 0.3s ease;
+}
+
+.input-group input:focus {
+  border-color: var(--accent);
+  outline: none;
+}
+
+.input-group button {
+  width: 100%;
+  padding: 14px;
+  background-color: var(--accent);
+  color: var(--white);
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.input-group button:hover {
+  background-color: var(--primary);
+}
+
+/* Responsive */
+@media screen and (max-width: 600px) {
+  .form-box {
+    margin: 20px;
+  }
+
+  .form-header {
+    font-size: 1.5em;
+    padding: 20px;
+  }
+
+  .form-body {
+    padding: 20px;
+  }
+
+  .input-group input,
+  .input-group button {
+    font-size: 1rem;
+    padding: 12px;
+  }
+}
+.signup-section {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.signup-section h3 {
+  font-size: 0.95em;
+  color: var(--text);
+}
+
+.signup-section a {
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.signup-section a:hover {
+  text-decoration: underline;
+}

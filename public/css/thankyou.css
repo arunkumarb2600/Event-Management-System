@@ -1,0 +1,140 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html {
+  height: 100%;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Hero Section */
+.hero {
+  height: 100vh;
+  background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.6)),
+              url('/photos/Mainpagebg.jpg') no-repeat center center/cover;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Navbar */
+nav {
+  width: 100%;
+  padding: 20px;
+  display: flex;
+  justify-content: flex-end;
+  position: absolute;
+  top: 0;
+  right: 0;
+}
+
+nav ul {
+  display: flex;
+  gap: 15px;
+}
+
+.about {
+  background: #F8A22F;
+  padding: 10px 18px;
+  text-decoration: none;
+  color: white;
+  margin-top: 50px;
+  margin-right: 90px;
+  margin-left: -60px;
+  border: none;
+  border-radius: 20px;
+  font-family: 'Righteous', cursive;
+}
+
+.about:hover {
+  letter-spacing: 0.02em;
+  background: #F8A22F;
+  box-shadow: 0 0 20px #F8A22F;
+  cursor: pointer;
+  transition: 0.5s;
+}
+
+/* Centered Content */
+.hero-center {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+
+.center-logo {
+  width: 150px;
+  border-radius: 50%;
+  margin-bottom: 30px;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+}
+
+.hero-center h1 {
+  font-size: 75px;
+  font-family: 'Righteous', cursive;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+}
+
+/* Login Button */
+.login-btn {
+  display: inline-block;
+  padding: 12px 30px;
+  font-size: 18px;
+  background-color: #fff;
+  color: #000;
+  text-decoration: none;
+  border-radius: 30px;
+  transition: all 0.3s ease;
+  margin: 20px 0 50px;
+}
+
+.login-btn:hover {
+  color: #000;
+  letter-spacing: 0.02em;
+  background: #F8A22F;
+  box-shadow: 0 0 20px #F8A22F;
+  cursor: pointer;
+}
+
+/* Social Links */
+.social-link {
+  display: flex;
+  gap: 25px;
+  font-size: 28px;
+}
+
+.social-link a {
+  color: white;
+  transition: transform 0.3s, color 0.3s;
+}
+
+.social-link a:hover {
+  transform: scale(1.2);
+  color: #f0c040;
+}
+.happy {
+    background: #F8A22F;
+  padding: 10px 18px;
+  text-decoration: none;
+  color: white;
+  margin-top: 50px;
+  margin-bottom: 50px;
+  margin-right: 0px;
+  margin-left: 0px;
+  border: none;
+  border-radius: 20px;
+  font-family: 'Righteous', cursive;
+}
+.happy:hover {
+  letter-spacing: 0.02em;
+  background: #F8A22F;
+  box-shadow: 0 0 20px #F8A22F;
+  cursor: pointer;
+  transition: 0.5s;
+}

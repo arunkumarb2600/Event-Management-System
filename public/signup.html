@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SRI KALYANI EVENTS - Sign Up</title>
+  <link rel="stylesheet" href="/css/signup.css" />
+</head>
+<body>
+  <main class="main-container">
+    <form action="/signup" method="post" class="form-box">
+      <div class="form-header">Sign Up</div>
+      <div class="form-body">
+        <div class="input-group">
+          <label for="Newusername1">Username</label>
+          <input type="text" id="Newusername1" name="username1" required />
+        </div>
+        <div class="input-group">
+          <label for="Newpassword1">Password</label>
+          <input type="password" id="Newpassword1" name="password1" required />
+        </div>
+        <div class="input-group">
+          <button type="submit">Sign Up</button>
+        </div>
+        <div class="signup-section">
+          <h3>Already have an account? <a href="/log">Log in</a></h3>
+        </div>
+      </div>
+    </form>
+  </main>
+  <script src="/signup.js"></script>
+</body>
+</html>

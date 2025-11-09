@@ -1,0 +1,3 @@
+MongoDB compass must be installed and connect to this URI "mongodb://localhost:27017"
+cd C:\Users\hkgee\EVENT_WEBSITE-main
+node express1.js

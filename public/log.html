@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Event Management System</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+  <link rel="stylesheet" href="/css/login.css"/>
+</head>
+<body>
+  <header class="hero">
+    <nav>
+      <a href="/index.html">
+        <img src="/photos/LOGO.png" alt="Logo" class="logo" />
+      </a>
+      <ul class="nav-links">
+        <li><a href="/index.html" class="nav-btn"><i class="fa-solid fa-house"></i></a></li>
+        <li><a href="/about.html" class="nav-btn">ABOUT US</a></li>
+        <li><a href="/index.html" class="nav-btn">BACK</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="center-wrapper">
+    <form onsubmit="login1(); return false;" class="login-container">
+      <div class="login-header">LOGIN</div>
+      <div class="login-form">
+        <div class="input-group">
+          <label for="username1">Username</label>
+          <input type="text" id="username1" name="username1" required />
+        </div>
+        <div class="input-group">
+          <label for="password1">Password</label>
+          <input type="password" id="password1" name="password1" required />
+        </div>
+        <div class="input-group">
+          <button type="submit">Login</button>
+        </div>
+        <p id="error1" style="color: red;"></p>
+        <div class="signup-section">
+          <h3>Not registered? <a href="/signup">Sign Up</a></h3>
+        </div>
+      </div>
+    </form>
+  </main>
+
+  <script src="login1.js"></script>
+</body>
+</html>
